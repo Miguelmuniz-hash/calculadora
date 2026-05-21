@@ -1,0 +1,31 @@
+.botões{
+    grid-template-columns: repeat(4, 1fr);
+    display: grid;
+
+    width: 500px;
+    height: 500px;
+
+    gap: 2px 2px;
+}
+
+.igual{
+    background-color: #1a5282;
+}
+
+.icone{
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 50px;
+}
+
+.icone p{
+    font-size: 30px;
+    font-family: sans-serif;
+}
+
+.icone img{
+    width: 80px;
+    height: 80px;
+    margin: 0;
+}
